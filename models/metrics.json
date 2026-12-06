@@ -1,0 +1,125 @@
+{
+    "best_model": "Random Forest",
+    "classes": [
+        "Brute Force",
+        "DoS",
+        "Normal",
+        "Probe",
+        "R2L",
+        "U2R"
+    ],
+    "selected_features": [
+        "service",
+        "flag",
+        "src_bytes",
+        "dst_bytes",
+        "logged_in",
+        "count",
+        "srv_count",
+        "serror_rate",
+        "srv_serror_rate",
+        "same_srv_rate",
+        "diff_srv_rate",
+        "srv_diff_host_rate",
+        "dst_host_count",
+        "dst_host_srv_count",
+        "dst_host_same_srv_rate",
+        "dst_host_diff_srv_rate",
+        "dst_host_same_src_port_rate",
+        "dst_host_srv_diff_host_rate",
+        "dst_host_serror_rate",
+        "dst_host_srv_serror_rate"
+    ],
+    "metrics": {
+        "Random Forest": {
+            "Accuracy": 0.9985,
+            "Precision": 0.9985,
+            "Recall": 0.9985,
+            "F1-Score": 0.9985,
+            "FPR": 0.0005,
+            "Inference Time (s)": 0.1063
+        },
+        "Decision Tree": {
+            "Accuracy": 0.9973,
+            "Precision": 0.9972,
+            "Recall": 0.9973,
+            "F1-Score": 0.9972,
+            "FPR": 0.0008,
+            "Inference Time (s)": 0.0055
+        },
+        "SVM (Linear)": {
+            "Accuracy": 0.9317,
+            "Precision": 0.9317,
+            "Recall": 0.9317,
+            "F1-Score": 0.9309,
+            "FPR": 0.0204,
+            "Inference Time (s)": 0.0039
+        },
+        "KNN": {
+            "Accuracy": 0.9914,
+            "Precision": 0.9914,
+            "Recall": 0.9914,
+            "F1-Score": 0.9913,
+            "FPR": 0.0024,
+            "Inference Time (s)": 2.4051
+        },
+        "MLP": {
+            "Accuracy": 0.9936,
+            "Precision": 0.9934,
+            "Recall": 0.9936,
+            "F1-Score": 0.9934,
+            "FPR": 0.0019,
+            "Inference Time (s)": 0.0156
+        }
+    },
+    "best_confusion_matrix": [
+        [
+            11,
+            0,
+            0,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            9185,
+            1,
+            0,
+            0,
+            0
+        ],
+        [
+            0,
+            1,
+            13463,
+            2,
+            2,
+            1
+        ],
+        [
+            0,
+            0,
+            14,
+            2317,
+            0,
+            0
+        ],
+        [
+            0,
+            0,
+            9,
+            0,
+            179,
+            0
+        ],
+        [
+            0,
+            0,
+            7,
+            0,
+            0,
+            3
+        ]
+    ]
+}
